@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import './App.css';
 
-// Get saved theme before component renders
+
 const getInitialTheme = () => {
   const saved = localStorage.getItem('student-theme');
   return saved ? saved : 'light';
